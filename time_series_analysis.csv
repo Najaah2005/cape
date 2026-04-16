@@ -1,0 +1,56 @@
+timestamp,location,vehicle_count,avg_speed_kmph,congestion_level
+2026-04-15 07:30,Nagercoil Junction,120,35,Medium
+2026-04-15 08:00,Nagercoil Junction,180,28,High
+2026-04-15 08:30,Nagercoil Junction,240,22,High
+2026-04-15 09:00,Nagercoil Junction,260,20,High
+2026-04-15 09:30,Nagercoil Junction,220,24,High
+2026-04-15 10:00,Nagercoil Junction,190,30,Medium
+2026-04-15 10:30,Nagercoil Junction,140,35,Low
+2026-04-15 15:30,Nagercoil Junction,100,40,Low
+2026-04-15 16:00,Nagercoil Junction,150,32,Medium
+2026-04-15 16:30,Nagercoil Junction,210,25,High
+2026-04-15 17:00,Nagercoil Junction,260,20,High
+2026-04-15 17:30,Nagercoil Junction,280,18,High
+2026-04-15 18:00,Nagercoil Junction,230,22,High
+2026-04-15 07:30,Kanyakumari Town,90,38,Low
+2026-04-15 08:30,Kanyakumari Town,150,30,Medium
+2026-04-15 09:30,Kanyakumari Town,180,25,High
+2026-04-15 07:30,Marthandam,130,32,Medium
+2026-04-15 08:30,Marthandam,210,25,High
+2026-04-15 09:30,Marthandam,240,20,High
+2026-04-15 07:30,Colachel,80,40,Low
+2026-04-15 08:30,Colachel,140,33,Medium
+2026-04-15 09:30,Colachel,170,28,Medium
+2026-04-15 07:30,Nagercoil,160,30,Medium
+2026-04-15 08:30,Nagercoil,260,22,High
+2026-04-15 09:30,Nagercoil,300,18,High
+2026-04-15 07:30,Kuzhithurai,120,34,Medium
+2026-04-15 08:30,Kuzhithurai,200,26,High
+2026-04-15 09:30,Kuzhithurai,230,21,High
+2026-04-15 07:30,Chunkankadai,110,36,Medium
+2026-04-15 08:30,Chunkankadai,190,28,High
+2026-04-15 09:30,Chunkankadai,210,24,High
+2026-04-15 07:30,Thuckalay,140,31,Medium
+2026-04-15 08:30,Thuckalay,220,23,High
+2026-04-15 09:30,Thuckalay,250,19,High
+2026-04-15 15:30,Kanyakumari Town,70,42,Low
+2026-04-15 16:30,Kanyakumari Town,140,34,Medium
+2026-04-15 17:30,Kanyakumari Town,190,28,High
+2026-04-15 15:30,Marthandam,120,35,Medium
+2026-04-15 16:30,Marthandam,200,27,High
+2026-04-15 17:30,Marthandam,260,22,High
+2026-04-15 15:30,Colachel,60,45,Low
+2026-04-15 16:30,Colachel,120,36,Medium
+2026-04-15 17:30,Colachel,150,30,Medium
+2026-04-15 15:30,Nagercoil,150,32,Medium
+2026-04-15 16:30,Nagercoil,250,24,High
+2026-04-15 17:30,Nagercoil,320,18,High
+2026-04-15 15:30,Kuzhithurai,110,36,Medium
+2026-04-15 16:30,Kuzhithurai,190,28,High
+2026-04-15 17:30,Kuzhithurai,240,22,High
+2026-04-15 15:30,Chunkankadai,100,38,Low
+2026-04-15 16:30,Chunkankadai,180,30,High
+2026-04-15 17:30,Chunkankadai,210,25,High
+2026-04-15 15:30,Thuckalay,130,34,Medium
+2026-04-15 16:30,Thuckalay,210,26,High
+2026-04-15 17:30,Thuckalay,270,21,High

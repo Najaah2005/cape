@@ -1,0 +1,18 @@
+timestamp,bus_id,route,boarding_stop,drop_stop,ticket_id,passenger_count,ticket_type,fare,payment_mode,current_occupancy,occupancy_level
+2026-04-15 07:30,BUS101,Nagercoil–Marthandam,Nagercoil,Kottar,TXN001,2,Adult,40,Cash,10,Low
+2026-04-15 07:33,BUS101,Nagercoil–Marthandam,Vadasery,Chunkankadai,TXN002,1,Student,15,UPI,11,Low
+2026-04-15 07:36,BUS101,Nagercoil–Marthandam,Kottar,Thuckalay,TXN003,3,Adult,60,Cash,14,Medium
+2026-04-15 07:40,BUS101,Nagercoil–Marthandam,Chunkankadai,Marthandam,TXN004,2,Adult,40,UPI,16,Medium
+2026-04-15 07:45,BUS101,Nagercoil–Marthandam,Thuckalay,Marthandam,TXN005,1,Senior,10,Cash,17,High
+
+2026-04-15 08:05,BUS202,Marthandam–Kuzhithurai,Marthandam,Kuzhithurai,TXN006,2,Adult,30,UPI,8,Low
+2026-04-15 08:10,BUS202,Marthandam–Kuzhithurai,Kaliyakkavilai,Kuzhithurai,TXN007,4,Student,40,Cash,12,Medium
+2026-04-15 08:15,BUS202,Marthandam–Kuzhithurai,Kuzhithurai,Kuzhithurai,TXN008,3,Adult,45,UPI,15,Medium
+
+2026-04-15 16:00,BUS303,Nagercoil–Colachel,Nagercoil,Colachel,TXN009,1,Adult,25,Card,6,Low
+2026-04-15 16:08,BUS303,Nagercoil–Colachel,Chunkankadai,Colachel,TXN010,2,Adult,40,Cash,8,Low
+2026-04-15 16:15,BUS303,Nagercoil–Colachel,Colachel,Colachel,TXN011,3,Student,30,UPI,11,Medium
+
+2026-04-15 17:00,BUS404,Kanyakumari–Nagercoil,Kanyakumari,Nagercoil,TXN012,5,Adult,75,Cash,20,High
+2026-04-15 17:10,BUS404,Kanyakumari–Nagercoil,Suchindram,Nagercoil,TXN013,2,Student,20,UPI,22,High
+2026-04-15 17:20,BUS404,Kanyakumari–Nagercoil,Nagercoil,Nagercoil,TXN014,4,Adult,60,Card,26,High
